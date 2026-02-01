@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(if exist .next rmdir /s /q .next)",
+      "Bash(taskkill:*)",
+      "Bash(gh auth status:*)",
+      "Bash(git init:*)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(\"/c/Program Files/GitHub CLI/gh\" auth status)"
+    ]
+  }
+}
